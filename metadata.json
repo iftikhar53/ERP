@@ -1,0 +1,5 @@
+{
+  "name": "Supabase ERP System",
+  "description": "A modern ERP system built with React and Supabase, featuring authentication and a dashboard foundation.",
+  "requestFramePermissions": []
+}
